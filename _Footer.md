@@ -1,1 +1,1 @@
-custom footer
+<b>Powered by Javier Solis</b>
