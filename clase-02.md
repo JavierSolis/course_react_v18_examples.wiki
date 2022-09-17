@@ -125,6 +125,7 @@ function App() {
 const POWERED_BY="Javier Solis"
 export default POWERED_BY
 ```
+
 - y para usarlo se debe importar
 
 ```js
@@ -142,6 +143,7 @@ function App() {
 
 export default App;
 ```
+
 - Para añadir pasar argumetos a un componente se pasa por propiedades, por ejemplo para añadir al componente
 
 ```js
@@ -151,7 +153,9 @@ export default App;
           comment='Comentario de prueba'
         />
 ```
+
 - dentro del componente se puede destructurar los valores y usarlos
+
 ```js
  const CommentCard=props=>{
   const {vote,user,comment}=props
@@ -170,7 +174,9 @@ export default App;
 }
 export default CommentCard
 ```
+
 - Añadiendo otro el App.js quedaría asi
+
 ```js
 ...
         <CommentCard 
@@ -185,6 +191,7 @@ export default CommentCard
         />
 ...
 ```
+
 <img src="imagenes/componentes_props.png">
 
 - En caso algun valor no se pase, se puede definir valores por defecto
@@ -193,9 +200,13 @@ export default CommentCard
 ```
 
 - Ahora añadiremos un componente dentro de otro, para eso se usa la propiedad predefinida chidlre de props, y esta se añade al componente padre
+
 - Por ejemplo, del diseño vemos que el marco blanco del fondo se repite
+
 <img src="imagenes/challenge_design.jpg">
+
 - Lo extraemos en un componente FrameWhite
+
 ```js
 //file: src/Components/FrameWhite/index.js
 const FrameWhite=props=>{
@@ -207,7 +218,9 @@ const FrameWhite=props=>{
   }
   export default FrameWhite
 ```
+
 - Cambiamos el componente CommentsCard quitandole el marco.
+
 ```js
 const CommentCard=props=>{
   const {vote,user,comment}=props
@@ -221,7 +234,9 @@ const CommentCard=props=>{
 }
 export default CommentCard
 ```
+
 - Por ultimo reordenamos los componentes en App.js para que Comment este dentro de FrameWhite
+
 ```js
 ...
 import FrameWhite from './Components/FrameWhite';
@@ -250,15 +265,18 @@ function App() {
 }
 export default App;
 ```
+
 <img src="imagenes/ejemplo_children.png">
 
 - En caso sea mas de un children, para trabajar con ellos en el que los contiene,los trata como un array
+
 ```js
 //para llamar al 1 hijo
 {props.children[0]}
 ```
 
 - Para aplicarlo con datos, como aún no vemos como obtenerlo por fetch, creamos un modulo con la data
+
 ```js
 //file:src/Modules/ModuleData.js
 const DATA={
@@ -266,7 +284,9 @@ const DATA={
   }
 export default DATA  
 ```
+
 - Modificamos el comment card para dibujar los datos, createAt, y para probar user lo pasamos como un objeto y asi dibujamos sus propiedades, con esto probado se pudo haber pasado todo el objeto comment en ves de cada campo***
+
 ```js
 const CommentCard=props=>{
   const {vote,user,comment,createdAt="created default"}=props
@@ -294,7 +314,9 @@ export default CommentCard
 ```
 
 - Tambien se debe copiar los archivos de imagenes en la carpeta public
+
 - Finalmente se edita el app.js para obtener los datos y pasarlos al componente
+
 ```js
 ...
 import DATA from './Modules/ModuleData';
@@ -324,5 +346,7 @@ function App() {
         />
         ...
 ```
+
 <img src="imagenes/captura_componentes_data.png">
+
 ### Resultado
