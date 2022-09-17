@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=VVUpVVWZULw
 
 - <span style="color:red">que hacer en caso el mismo atomo se repite en dos lugares, se toma como diferentes o se aplica??</span>
 - Se usará este diseño, se muestra las divisiones para cada componente
-<img src="captures_web_preview/challenge_design.jpg">
+<img src="imagenes/challenge_design.jpg">
 - Una primera división sería
 ```js
 <div className='comments-page'>
@@ -44,7 +44,7 @@ https://www.youtube.com/watch?v=VVUpVVWZULw
 ```
 - En este caso se indico una clase en cada componente y luego se modifo app.css para darle estilos
 
-<img src="captures_web_preview/class_02_preview_design_css.png">
+<img src="imagenes/class_02_preview_design_css.png">
 
   añadiendo todo en app.js se ve asi:
 
@@ -182,7 +182,7 @@ export default CommentCard
         />
 ...
 ```
-<img src="captures_web_preview/componentes_props.png">
+<img src="imagenes/componentes_props.png">
 
 - En caso algun valor no se pase, se puede definir valores por defecto
 ```js
@@ -191,7 +191,7 @@ export default CommentCard
 
 - Ahora añadiremos un componente dentro de otro, para eso se usa la propiedad predefinida chidlre de props, y esta se añade al componente padre
 - Por ejemplo, del diseño vemos que el marco blanco del fondo se repite
-<img src="captures_web_preview/challenge_design.jpg">
+<img src="imagenes/challenge_design.jpg">
 - Lo extraemos en un componente FrameWhite
 ```js
 //file: src/Components/FrameWhite/index.js
@@ -247,7 +247,7 @@ function App() {
 }
 export default App;
 ```
-<img src="captures_web_preview/ejemplo_children.png">
+<img src="imagenes/ejemplo_children.png">
 
 - En caso sea mas de un children, para trabajar con ellos en el que los contiene,los trata como un array
 ```js
@@ -321,5 +321,5 @@ function App() {
         />
         ...
 ```
-<img src="captures_web_preview/captura_componentes_data.png">
+<img src="imagenes/captura_componentes_data.png">
 ### Resultado

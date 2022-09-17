@@ -61,4 +61,4 @@ function App() {
 ...
 ```
 ### Resultado
-<img src="captures_web_preview/clase01.png">
+<img src="imagenes/clase01.png">
