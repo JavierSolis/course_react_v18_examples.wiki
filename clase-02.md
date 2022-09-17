@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=VVUpVVWZULw
 - Se usará este diseño, se muestra las divisiones para cada componente
 <img src="imagenes/challenge_design.jpg">
 - Una primera división sería
+
 ```js
 <div className='comments-page'>
 
@@ -34,6 +35,7 @@ https://www.youtube.com/watch?v=VVUpVVWZULw
 ```
 
 - Se puede agregar los estilos en linea o en App.css; si se hace en linea, ojo, usar camel case en caso sea una propiedad con nombre separada por guión como background-color
+
 ```js
 <img style={{
   width:'4rem',
@@ -42,6 +44,7 @@ https://www.youtube.com/watch?v=VVUpVVWZULw
 }}>
 
 ```
+
 - En este caso se indico una clase en cada componente y luego se modifo app.css para darle estilos
 
 <img src="imagenes/class_02_preview_design_css.png">
