@@ -15,3 +15,6 @@ http://ecotrust-canada.github.io/markdown-toc/
 - Iconos para react<br>
   https://react-icons.github.io/react-icons/<br>
   npm install react-icons --save
+- Formar de obtener datos de forms: https://stackoverflow.com/questions/23427384/get-form-data-in-reactjs
+- Por probar si es mas util que el nativo, librería de formulario: https://react-hook-form.com/
+- Ejemplo básico de form https://medium.com/swlh/building-controlled-forms-using-functional-components-in-react-965d033a89bd
