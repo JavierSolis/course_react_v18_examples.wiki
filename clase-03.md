@@ -2,11 +2,11 @@
 
 ### Notas
 
-- Se revisarás los useState,variables de estados para los componentes
+- Se revisará los useState, variables de estados para los componentes
 
 - UseState es un hook, es una función que me permite modificar el valor de la variable de estado, se espera que el componente reaccione al este cambio
-- Para el continuar con el reto de fronmentor, se usara estado en el botón de voto de comentario
-- Para tener estilos separados por componente se esta usando SASS, la desventajas es que si se tiene un componente con el mismo nombre se sobreescribira, aun estoy invetigando que se puede hacer en estos casos
+- Para el continuar con el reto de fronmentor, se usará estado en el botón de voto de comentario
+- Para tener estilos separados por componente se está usando SASS, la desventaja es que si se tiene un componente con el mismo nombre se sobreescribirá, aún estoy investigando que se puede hacer en estos casos
   - Una opción es usar styled componentes, pero eso hace el archivos mas grande que usando archivos SASS
 
 - Se agregó el style.scss

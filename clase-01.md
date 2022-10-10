@@ -6,6 +6,7 @@
 - En package.json tambien estan las dependencias
 - todo lo que esta en node_modules es lo que se indico en las dependencias
 - browserList, indica si el uso es mayor a 0.2% es donde funcionara
+
 ```json
 # file: package.json>browserlist
 ...
@@ -16,6 +17,7 @@
     ],
 ...
 ```
+
 - el archivo package-lock.json, recaba la ultima información de como se configuró el proyecto
 - no es necesario subir node_modulos, en si lo que este indicado en .gitignore que se crea a crear el proyecto react
 - index.js mete la aplicación con react en root el cual se definio en el archivo index.html del public, pero en donde se trabajara es en App.js
@@ -61,4 +63,5 @@ function App() {
 ...
 ```
 ### Resultado
+
 <img src="imagenes/clase01.png">
